@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando1\\practicando1\\practicando1\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|solutionrelative:practicando1\\personaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando1\\practicando1\\practicando1\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|solutionrelative:practicando1\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|a:\\facultad\\cursando\\desarollo de software\\practicando1\\practicando1\\practicando1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A694F2C2-404E-A884-1985-70F47F5D144E}|Practicando1\\Practicando1.csproj|solutionrelative:practicando1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\Persona.cs",
+              "RelativeDocumentMoniker": "Practicando1\\Persona.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\Persona.cs",
+              "RelativeToolTip": "Practicando1\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T18:37:58.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonaService.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\PersonaService.cs",
+              "RelativeDocumentMoniker": "Practicando1\\PersonaService.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\PersonaService.cs",
+              "RelativeToolTip": "Practicando1\\PersonaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:57:31.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\Program.cs",
+              "RelativeDocumentMoniker": "Practicando1\\Program.cs",
+              "ToolTip": "A:\\FACULTAD\\CURSANDO\\DESAROLLO DE SOFTWARE\\PRACTICANDO1\\Practicando1\\Practicando1\\Program.cs",
+              "RelativeToolTip": "Practicando1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:45:12.982Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
